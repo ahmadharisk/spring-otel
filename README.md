@@ -19,7 +19,3 @@ Tujuan utama project ini adalah menunjukkan bagaimana:
 - Prometheus (Metrics)
 - Grafana (Visualization)
 - Jaeger / Tempo (Tracing)
-
----
-
-## 📦 Arsitektur
